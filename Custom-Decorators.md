@@ -1,4 +1,3 @@
-## Custom Decorators
 Within a custom decorator (`php artisan make:decorator`) you can put any code you want to execute before or after the nested decorators.
 For example:  
 * Firing off events/emails/notifications
